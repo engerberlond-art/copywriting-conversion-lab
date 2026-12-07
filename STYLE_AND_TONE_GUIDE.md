@@ -7,7 +7,7 @@ Core linguistic and structural standards applied across all conversion copy, pro
 ## 1. Core Principles
 
 - **Clarity Over Cleverness:** A reader should grasp the core offer in under three seconds. Wordplay never comes at the expense of comprehension.
-- **Specificity Over Adjectives:** Replace vague praise (*"fast," "powerful," "innovative"*) with concrete outcomes, numbers, or mechanisms (*"cuts review time by 40%," "flags syntax errors before merge"*).
+- **Specificity Over Adjectives:** Replace vague praise (*fast, powerful,innovative*) with concrete outcomes, numbers, or mechanisms (*cuts review time by 40%, flags syntax errors before merge*).
 - **Active Voice by Default:** Lead with the actor and the action. Active sentences read faster and build stronger authority.
 - **Outcome Before Feature:** Explain what changes for the user first, then introduce the feature that makes it possible.
 
@@ -30,7 +30,7 @@ Before finalizing any piece of copy, verify:
 1. **The First-Line Hook:** Does the opening sentence earn the reader's attention without warm-up fluff?
 2. **Scannability:** Can a busy reader understand the page by reading only headlines, bold lead-ins, and bullet points?
 3. **Friction Check:** Are there passive constructions, redundant adverbs, or multi-clause sentences that can be tightened?
-4. **CTA Precision:** Does the button or closing line state the exact value of clicking (e.g., *"Get the Audit Checklist"* instead of *"Submit"*)?
+4. **CTA Precision:** Does the button or closing line state the exact value of clicking (e.g., *Get the Audit Checklist* instead of *Submit*)?
 
 ---
 
