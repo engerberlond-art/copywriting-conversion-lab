@@ -51,7 +51,7 @@ Haytham
 ## Email 3: Gentle Follow-Up (No Guilt, Clear Exit)
 
 - **Scenario:** Follow-up to Mark at **MetricFlow** 5 days later
-- **Goal:** Re-open the thread cleanly after silence while giving an easy "not now" option.
+- **Goal:** Re-open the thread cleanly after silence while giving an easy not now option.
 - **Tone:** Calm, confident, zero pressure
 
 ### Draft
