@@ -35,7 +35,7 @@ High-clarity interface copy designed to reduce cognitive friction, guide user on
 ---
 
 ## 4. Cancellation / Downgrade Friction Reducer
-- **Context:** A user clicks "Cancel Subscription" due to temporary low usage.
+- **Context:** A user clicks Cancel Subscription due to temporary low usage.
 - **Goal:** Respect user autonomy while offering a lower-friction alternative to full churn.
 
 | ❌ Generic Copy | ✅ Conversion-Focused Microcopy |
