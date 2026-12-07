@@ -1,4 +1,4 @@
-# 🧩 Sample 03: Product & UX Microcopy
+ # 🧩 Sample 03: Product & UX Microcopy
 
 High-clarity interface copy designed to reduce cognitive friction, guide user onboarding, and turn moments of hesitation or error into confident action.
 
@@ -45,6 +45,6 @@ High-clarity interface copy designed to reduce cognitive friction, guide user on
 ---
 
 ## 🧠 Copywriter's Strategic Notes
-1. **Context-Aware Reassurance:** At high-anxiety steps (like repository permissions or billing), microcopy proactively answers the user's unspoken objection (*"Will you store my code?"*).
+1. **Context-Aware Reassurance:** At high-anxiety steps (like repository permissions or billing), microcopy proactively answers the user's unspoken objection (*Will you store my code?*).
 2. **Blame-Free Errors:** Never show raw error codes alone; explain what happened in plain English and provide the exact next click to recover.
 3. **Specific Button Labels:** Every CTA describes the concrete outcome of clicking (*Authorize Read-Only Access*, *Pause Workspace*) rather than vague verbs (*Submit*, *OK*).
